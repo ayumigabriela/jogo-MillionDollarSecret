@@ -1,0 +1,20 @@
+{
+  "name": "o-segredo",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp - O Segredo - Reality Show Multiplayer para 4-6 jogadores",
+  "main": "src/bot/index.js",
+  "scripts": {
+    "start": "node src/bot/index.js",
+    "dev": "node --watch src/bot/index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@whiskeysockets/baileys": "^6.7.14",
+    "dotenv": "^16.4.5",
+    "pino": "^9.2.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

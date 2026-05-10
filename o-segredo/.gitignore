@@ -1,0 +1,20 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (chaves de API!)
+.env
+.env.local
+
+# Sessão do WhatsApp (NÃO subir — dá acesso à sua conta!)
+.auth/
+
+# Banco de dados local
+data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db

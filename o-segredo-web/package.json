@@ -1,0 +1,16 @@
+{
+  "name": "o-segredo-web",
+  "version": "1.0.0",
+  "description": "O Segredo — versão Web (multiplayer no navegador)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
